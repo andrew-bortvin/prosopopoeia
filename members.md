@@ -53,7 +53,7 @@ after_banner: true
 </div>
 <div id="andrew" class="icon-text" style="display:none;">
   <p>
-  	Andrew Bortvin is a versatile keyboardist based in Baltimore and New York City. His primary teachers include Peter Sykes and Adam Pearl. He has performed in festivals and workshops such as the San Francisco Early Music Society’s Baroque Workshop, St. Andrew’s Baroque Performance Course, the Oberlin Baroque Performance Institute, and Amherst Early Music Academy. Andrew performs extensively throughout the east coast with the Baltimore Baroque Band, Peabody Renaissance Ensemble, Ensemble Prose, Reverie Baroque, and in opera and chamber music ensembles. Outside of early music, Andrew has earned his PhD at Johns Hopkins University in computational biology. 
+Andrew Bortvin is a versatile keyboardist based in New York City, currently pursuing his Masters in Historical Performance at the Juilliard School. His primary teachers include Peter Sykes and Adam Pearl. He has performed in festivals and workshops such as the Berwick Academy for Historically Informed Performance, the St. Andrew’s Baroque Performance Course, the Oberlin Baroque Performance Institute, and Amherst Early Music Academy. Andrew performs extensively throughout the east coast with Juilliard415, the Baltimore Baroque Band, Peabody Renaissance Ensemble, reverie baroque, and in opera and chamber music ensembles. Outside of early music, Andrew has earned his PhD in computational biology at Johns Hopkins University.
   </p>
 </div>
 <div id="riley" class="icon-text" style="display:none;">
